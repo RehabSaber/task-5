@@ -1,0 +1,524 @@
+body {
+    font-family: "IBM Plex Sans Arabic", sans-serif;
+}
+
+
+/* ..................sidebar nav...................... */
+
+.sidebar {
+    height: 100vh;
+    position: sticky;
+    top: 0;
+}
+
+.h4-word {
+    color: #000;
+    font-size: 35px;
+}
+
+.sm-words {
+    color: #525c6c;
+    font-size: 17px;
+}
+
+.nav-icon {
+    width: 55px;
+    height: 55px;
+    color: #fff;
+    background-color: #2e4eef;
+    font-size: 22px;
+}
+
+.active-link {
+    background-color: #eff6ff !important;
+    color: #1447e6 !important;
+    border-radius: 12px;
+    border: 1px solid #e5f0ff;
+}
+
+.most-link {
+    color: #555f6e !important;
+    border-radius: 12px;
+}
+
+.most-link:hover {
+    background-color: #f9fafb !important;
+}
+
+.quick-item {
+    background-color: #fdfdfd;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.quick-item:hover {
+    background-color: #f1f5f9;
+}
+
+.quick-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.bg-light-blue {
+    background-color: #dbe8fc;
+}
+
+.text-blue {
+    color: #2563eb;
+}
+
+.bg-light-green {
+    background-color: #d5f3e1;
+}
+
+.text-green {
+    color: #16a34a;
+}
+
+.bg-light-purple {
+    background-color: #efe0fc;
+}
+
+.text-purple {
+    color: #9333ea;
+}
+
+.bg-light-orange {
+    background-color: #fce5d5;
+}
+
+.text-orange {
+    color: #ea580c;
+}
+
+
+/* .................................................... */
+
+.header-title {
+    font-size: 2rem;
+}
+
+.small-money {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.logo-box {
+    width: 55px;
+    height: 55px;
+    background-color: #3e3ce2;
+}
+
+.header-btn {
+    width: 40px;
+    height: 40px;
+    color: #364153;
+}
+
+.notification-badge {
+    padding: 4px 7px;
+    font-size: 10px;
+}
+
+.user-status {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.profile-img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+.bg-light-green {
+    background-color: #e8f5e9 !important;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.sec-online {
+    width: 7px;
+    height: 7px;
+    background-color: #2e7d32;
+    border-radius: 50%;
+    display: inline-block;
+    margin-left: 2px;
+}
+
+.btn-light {
+    background-color: #f8f9fa;
+    border-color: #e9ecef !important;
+}
+
+
+/*................................................... */
+
+.stat-card {
+    border: none;
+}
+
+.card-text {
+    font-weight: 500;
+    color: #6c757d;
+}
+
+.cost-word {
+    font-size: 2rem !important;
+}
+
+
+/* ........................................................ */
+
+.bg-light-success {
+    background-color: #e8f5e9 !important;
+}
+
+.activity-card {
+    border-top: none;
+    border-right: none;
+    border-bottom: none;
+}
+
+.transaction-avatar {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+}
+
+.transaction-icon-box {
+    width: 38px;
+    height: 38px;
+    font-size: 0.9rem;
+}
+
+.extra-small {
+    font-size: 0.75rem;
+}
+
+.text-xs {
+    font-size: 0.7rem !important;
+}
+
+.text-sm {
+    font-size: 0.95rem;
+}
+
+.py-1-5 {
+    padding-top: 0.35rem !important;
+    padding-bottom: 0.35rem !important;
+}
+
+.py-0-5 {
+    padding-top: 0.15rem !important;
+    padding-bottom: 0.15rem !important;
+}
+
+main .row.g-4 {
+    display: flex;
+    align-items: stretch;
+}
+
+main .row.g-4>[class*="col-"] {
+    display: flex;
+}
+
+main .col-lg-4>.d-flex.flex-column {
+    width: 100%;
+    height: 100%;
+}
+
+main .col-lg-8>.bg-white {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.table-responsive {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.table-responsive table {
+    height: 100%;
+    margin-bottom: 0 !important;
+}
+
+.table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.table {
+    margin-bottom: 0 !important;
+}
+
+.bill-item {
+    height: 100%;
+}
+
+@media (max-width: 991.98px) {
+    main .row.g-4,
+    main .row.g-4>[class*="col-"] {
+        display: block;
+    }
+    .table-responsive {
+        overflow-x: auto;
+    }
+}
+
+
+/* ................................................. */
+
+.main-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.02);
+}
+
+.card-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.details-link {
+    text-decoration: none;
+    color: #64748b;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.details-link i {
+    font-size: 0.7rem;
+    margin-right: 4px;
+}
+
+.text-xs {
+    font-size: 0.75rem;
+}
+
+.budget-overview-box {
+    background-color: #f1f5f9;
+    border-radius: 14px;
+}
+
+.budget-total-val {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1d4ed8;
+}
+
+.budget-remain-val {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #15803d;
+}
+
+.main-blue-bar {
+    background-color: #2563eb;
+}
+
+.progress {
+    height: 6px;
+    background-color: #e2e8f0;
+    border-radius: 10px;
+}
+
+.category-item {
+    background-color: #ffffff;
+    border: 1px solid #f1f5f9;
+    border-radius: 14px;
+}
+
+.cat-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.cat-name {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #1e293b;
+}
+
+.cat-sub {
+    font-size: 0.75rem;
+    color: #64748b;
+}
+
+.cat-amount {
+    font-weight: 700;
+    font-size: 1rem;
+    color: #0f172a;
+}
+
+.cat-badge {
+    font-size: 0.7rem;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 4px;
+}
+
+.account-row {
+    background-color: #f8fafc;
+    border-radius: 14px;
+}
+
+.account-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+.account-title {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.account-subtitle {
+    font-size: 0.75rem;
+    color: #64748b;
+}
+
+.account-balance {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.payment-card {
+    border-radius: 16px;
+    height: 180px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.04);
+}
+
+.bg-visa {
+    background: #372AAC
+}
+
+.bg-mastercard {
+    background: #ce1234;
+}
+
+.bg-paypal {
+    background: #193CB8;
+}
+
+.card-badge-top {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 2px 10px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    backdrop-filter: blur(4px);
+}
+
+.card-chip-element {
+    width: 38px;
+    height: 28px;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 6px;
+}
+
+.card-number-display {
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.chart-wrapper {
+    height: 160px;
+}
+
+.h-120 {
+    height: 120px;
+}
+
+.chart-bar {
+    width: 14px;
+    border-radius: 4px 4px 0 0;
+}
+
+.bg-orange-light {
+    background-color: #fff7ed;
+}
+
+.bg-red-light {
+    background-color: #fef2f2;
+}
+
+.bg-pink-light {
+    background-color: #fdf2f8;
+}
+
+.bg-emerald-light {
+    background-color: #f0fdf4;
+}
+
+.bg-blue-light {
+    background-color: #eff6ff;
+}
+
+.bg-purple-light {
+    background-color: #faf5ff;
+}
+
+.bg-green-badge {
+    background-color: #dcfce7;
+}
+
+.bg-red-badge {
+    background-color: #fee2e2;
+}
+
+.bg-orange-badge {
+    background-color: #ffedd5;
+}
+
+.text-orange {
+    color: #f97316;
+}
+
+.text-orange-color {
+    color: #ea580c;
+}
+
+.text-pink {
+    color: #db2777;
+}
+
+.text-emerald {
+    color: #16a34a;
+}
+
+.text-purple {
+    color: #9333ea;
+}
+
+.bg-emerald {
+    background-color: #16a34a;
+}
+
+.bg-orange {
+    background-color: #f97316;
+}
+
+.bg-pink {
+    background-color: #db2777;
+}
